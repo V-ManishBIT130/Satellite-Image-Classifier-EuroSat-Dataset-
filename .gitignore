@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+.env
+.venv/
+venv/
+
+# Data and large assets
+data/EuroSAT/
+data/IndiaSAT/
+data/SouthIndia_Tiles/
+custom test images/
+*.tif
+*.tiff
+
+# Models and checkpoints
+*.pth
+split_indices.pkl
+
+# Outputs
+accuracy_curve_pure.png
+confusion_matrix_pure.png
+finetune_v3_curve.png
+india_confusion_matrix_v3.png
+*_pure_map.png
+*_inference.png
+*_result.png
+
+# Archive
+archive/
+
+# OS
+.DS_Store
+Thumbs.db
