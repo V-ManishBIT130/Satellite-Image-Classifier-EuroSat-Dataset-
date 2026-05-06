@@ -20,7 +20,11 @@ pip install -r requirements.txt
 ```
 
 ## Dataset
-Place the EuroSAT dataset in this folder structure:
+Download EuroSAT (official source):
+
+- https://madm.dfki.de/files/sentinel/EuroSAT.zip
+
+Extract the zip and place the dataset in this folder structure:
 
 ```
 ./data/EuroSAT/
